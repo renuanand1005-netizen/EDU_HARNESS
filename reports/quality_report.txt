@@ -1,0 +1,36 @@
+==================================================
+DOCUMENT : finalised_pre_read.docx
+TYPE     : UNKNOWN — skipped (filename must contain 'case' or 'post')
+
+PS C:\Users\DELL\OneDrive\Desktop\EDU_HARNESS> & C:\Users\DELL\AppData\Local\Python\pythoncore-3.14-64\python.exe c:/Users/DELL/OneDrive/Desktop/EDU_HARNESS/agents/gatekeeper.py
+
+EduHarness Gatekeeper — validating 3 document(s)...
+
+==================================================
+DOCUMENT : Genai_For_business_casestudy_FINAL (1).docx
+TYPE     : CASE STUDY
+STATUS   : FAIL
+
+Missing Sections:
+  • The Early Challenge
+  • Scaling Prediction
+  • What Happens When
+  • Turning Points
+  • Discussion Anchors
+
+Additional Validation Failures:
+  • fewer than 5 risks in 'Risks & Pitfalls' (found 0)
+  • fewer than 5 KPIs in 'Key Metrics & KPIs' (found 0)
+  • fewer than 6 customer examples in 'Customer Examples' (found 0)
+  • 'References' section is missing
+
+==================================================
+DOCUMENT : fianlised_post_read_1 (1).docx
+TYPE     : POST READ
+STATUS   : PASS
+
+  All checks passed. Document is approved.
+
+==================================================
+DOCUMENT : finalised_pre_read.docx
+TYPE     : UNKNOWN — skipped (filename must contain 'case' or 'post')
